@@ -7,5 +7,6 @@
 **Might Fix.** Don't do this and you won't run into this issue.
 ### Start time, end time, and distance in .rctrk file remain unchanged after points are excised.
 **No Fix Planned.** Radiaverse does use distance and time period data, but most excised data will be a small portion of the total track.
-
+### Downloading excised file on iOS gives .json instead of .rctrk extension for the modified file.
+**Looking into this.**
 
